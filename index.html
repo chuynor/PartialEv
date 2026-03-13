@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Inventory Registration System</h1>
+        <div id="status-online" class="status online"> Online</div>
+    </header>
+
+<main>
+    <form id="form-product">
+        <input type="text" id="input-name" placeholder="Product name" required>
+        <input type="number" id="input-quantity" placeholder="Quantity" required>
+        <button type="submit">Save</button>
+    </form>
+
+    <section>
+        <h2>Registered Products</h2>
+        <ul id="list-products">
+        </ul>
+    </section>
+</main>
+
+<script src="db.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
